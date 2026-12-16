@@ -2,8 +2,7 @@
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/skrhakv/CryptoBench/blob/master/LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.1093%2Fbioinformatics%2Fbtae745-blue.svg)](https://doi.org/10.1093/bioinformatics/btae745)
 [![PubMed](https://img.shields.io/badge/PubMed-39693053-blue.svg)](https://pubmed.ncbi.nlm.nih.gov/39693053/)
-[![Dataset](https://img.shields.io/badge/Dataset%20on%20OSF-10.17605%2FOSF.IO%2FPZ4A9%20-blue.svg)](https://osf.io/pz4a9/)
-
+[![Dataset](https://img.shields.io/badge/Dataset%20on%20Zenodo-10.5281%2Fzenodo.25296667%20-blue.svg)](https://doi.org/10.5281/zenodo.25296667)
 
 Protein cryptic binding sites are sites that are spatially malformed or inaccessible in their unbound state but become visible through some external factor, such as ligand binding (see the example below). Identifying these sites is important in many applications from bioengineering to drug discovery. CryptoBench is a large-scale dataset designed to aid in the development and evaluation of new cryptic binding site prediction methods.
 
@@ -15,7 +14,7 @@ Illustration of the unbound state of Cobyrinic acid a,c diamide synthase (PDB ID
 ## About
 CryptoBench contains [over 1,000 structures](https://academic.oup.com/view-large/500101074) making it  substantially larger than any dataset available before. It can be used for training novel cryptic binding site prediction methods as it was demonstrated by training protein language model-based baseline method [within the CryptoBench manuscript](https://academic.oup.com/view-large/figure/500101098/btae745f4.tif).
 
-The complete CryptoBench dataset, including train-test splits, CIF files, and PyMOL visualization scripts, is available on the [OSF framework](https://osf.io/pz4a9/). 
+The complete CryptoBench dataset, including train-test splits, CIF files, and PyMOL visualization scripts, is available on the [Zenodo](https://doi.org/10.5281/zenodo.25296667). 
 
 ## Tutorial
 To facilitate working with CryptoBench, we offer a [`tutorial/tutorial.ipynb` notebook](https://github.com/skrhakv/CryptoBench/blob/master/tutorial/tutorial.ipynb). This tutorial provides step-by-step guidance for parsing, handling train-test splits, and visualizing data within the dataset.
